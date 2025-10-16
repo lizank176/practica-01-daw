@@ -1,1 +1,32 @@
+# Archivos de entorno
+.env
+*.pem
+
+# Configuración de VS Code
+.vscode/
 .vscode-server/
+
+# Configuración de sistema
+.cache/
+.dotnet/
+.ssh/
+.bash*
+.profile
+.lesshst
+.wget-hsts
+.sudo_as_admin_successful
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+git add conf php scripts README.md .gitignore
+git commit -m "Subida limpia de la práctica LAMP"
+git branch -M main
+git push -u origin main
+
